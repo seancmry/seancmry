@@ -4,7 +4,7 @@ Automation engineer in **Berlin**. CRM/ops glue, workflow automation, and HITL A
 
 ## Find me
 
-- Site: [seancmry.github.io](https://seancmry.github.io)
+- Site: [seanmurray.de](https://seanmurray.de/)
 - LinkedIn: [seanmurrayde](https://www.linkedin.com/in/seanmurrayde)
 - Email: [seanmurray.de@gmail.com](mailto:seanmurray.de@gmail.com)
 
